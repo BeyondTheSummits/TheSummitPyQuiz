@@ -67,6 +67,8 @@ High score leaderboard
 Graphical User Interface (GUI)
 Additional question categories
 
+Versions: v1.0 (available), v2.0 (available), v3.0 (available)
+
 Author:
 Beyond The Summits, MB,
 Created using Python
